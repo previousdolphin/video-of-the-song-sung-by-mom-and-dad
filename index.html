@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iris &amp; Kim Sing to Us — A Wedding Recording, Nov 2021</title>
+<meta name="description" content="A home-video archive page preserving the moment Iris and Kim sang to their child at their wedding reception in November 2021.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- HEADER START -->
+<header class="archive-bar">
+  <p class="archive-bar__label">HOME MOVIES &middot; FAMILY ARCHIVE</p>
+  <p class="archive-bar__reel">REEL 01</p>
+</header>
+<!-- HEADER END -->
+
+<main>
+
+  <!-- STAGE START -->
+  <section class="stage" id="stage" aria-label="Video recording of Iris and Kim singing">
+    <p class="visually-hidden">This page shares a home video recording of Iris and Kim singing to their child at their wedding reception on November 6th, 2021.</p>
+
+    <div class="stage__inner">
+
+      <h1 class="stage__title">A Song From Mom &amp; Dad</h1>
+      <p class="stage__subtitle">Iris &amp; Kim &middot; recorded live at our wedding, November 2021</p>
+
+      <ul class="chips" id="chips">
+        <li class="chip">REEL 01</li>
+        <li class="chip">SIDE A</li>
+        <li class="chip">NOV 06 2021</li>
+        <li class="chip" id="chipRuntime">RUNTIME &mdash;:&mdash;</li>
+      </ul>
+
+      <div class="film-frame" id="filmFrame">
+
+        <span class="rec-dot" aria-hidden="true"><span class="rec-dot__pip"></span> REC</span>
+
+        <canvas class="leader" id="filmCanvas" aria-hidden="true"></canvas>
+
+        <video
+          id="stageVideo"
+          class="film-frame__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          controls
+          preload="metadata">
+          <source src="https://pub-b8be2d42a56f45ea932b63dd513a009c.r2.dev/u/5d6qfpzfwi1xz0b/0579da502fea985d-ruzlihisnotponzi.mp4" type="video/mp4">
+          Your browser can't play this video file directly — the recording of Iris and Kim singing lives at the source link in this page's video tag.
+        </video>
+
+        <!-- CONTROLS START -->
+        <button type="button" class="play-overlay" id="playOverlay" aria-label="Play the recording with sound">
+          <span class="play-overlay__ring"></span>
+          <span class="play-overlay__icon" aria-hidden="true">&#9658;</span>
+          <span class="play-overlay__text">Press play</span>
+        </button>
+
+        <div class="transport" id="transport" hidden>
+          <button type="button" class="transport__btn" id="toggleBtn" aria-label="Pause">
+            <span aria-hidden="true">&#10073;&#10073;</span>
+          </button>
+          <input type="range" class="transport__scrub" id="scrubber" min="0" max="100" value="0" step="0.1" aria-label="Seek through the recording">
+          <span class="transport__time" id="timeDisplay">0:00 / 0:00</span>
+          <button type="button" class="transport__btn" id="muteBtn" aria-label="Mute" aria-pressed="false">
+            <span aria-hidden="true">&#128266;</span>
+          </button>
+        </div>
+
+        <div class="end-card" id="endCard" hidden>
+          <p>That's the song.</p>
+          <button type="button" class="end-card__btn" id="replayBtn">Play it again</button>
+        </div>
+        <!-- CONTROLS END -->
+
+      </div>
+
+      <p class="watch-note" id="watchNote" aria-live="polite"></p>
+
+    </div>
+  </section>
+  <!-- STAGE END -->
+
+  <!-- ABOUT START -->
+  <section class="about" id="about">
+    <article class="about__card">
+      <h2>The Recording</h2>
+      <p>On November 6th, 2021, in the middle of our wedding reception, my mom Iris and my dad Kim stood up, found each other's hands, and sang. No rehearsal, no cue card — just the two of them, a microphone passed between tables, and a song they wanted us to have forever. Someone in the crowd had the sense to hit record. This is that footage, unedited, exactly as it happened.</p>
+      <p>We're keeping it here instead of letting it disappear into a camera roll. If you were there, you might remember the room going quiet. If you weren't, now you know what it sounded like.</p>
+    </article>
+  </section>
+  <!-- ABOUT END -->
+
+  <!-- GUESTBOOK START -->
+  <section class="guestbook" id="guestbook">
+    <article class="guestbook__card">
+      <h2>Sign the Guestbook</h2>
+      <p>Watched it? Tell us what you felt — this becomes part of the archive too.</p>
+
+      <form action="https://yourveryownweb.site/f/nr7bsrsqn8uz4gm9" method="POST" class="guestbook__form">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="relationship">How you know us <span class="field__optional">(optional)</span></label>
+          <input type="text" id="relationship" name="relationship" placeholder="e.g. cousin, college friend, neighbor" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="message">Your note</label>
+          <textarea id="message" name="message" rows="4" required placeholder="What stood out to you?"></textarea>
+        </div>
+
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+        <button type="submit" class="guestbook__submit">Add to the archive</button>
+      </form>
+    </article>
+  </section>
+  <!-- GUESTBOOK END -->
+
+</main>
+
+<!-- FOOTER START -->
+<footer class="site-footer">
+  <p class="site-footer__note">An archive, not a broadcast — kept for family and whoever we let in.</p>
+  <p class="yvow-credit">Built with help from <a href="https://yourveryownweb.site" rel="noopener">YourVeryOwnWeb.site</a></p>
+</footer>
+<!-- FOOTER END -->
+
+<script src="assets/js/scripts.js"></script>
+</body>
+</html>
